@@ -14,10 +14,11 @@
     * The nerf dual pistols would be funny but its also a lot less fire compare to the recommendations 
 
 # Quick Notes about Buying a gel blaster not from this list
-So if you don't like any of the style or price of these search gel blasters in whatever store you want
+So if you don't like any of the style or price of these... 
 - Amazon is a good start but watch out for crappy ones
-- Amazon also some times has awesome deals so watch for those for a better price
-- Ebay or Facebook market place also has amazing deals if you can find them
+- Amazon & Ebay sometimes has awesome deals so watch for those for a better price
+- Facebook market place also has amazing deals if you can find them
+- A lot of the cheaper Manual priming weapons can be found at places like good will, you might even be able to find higher end automatic ones if you are lucky 
  
 
 
