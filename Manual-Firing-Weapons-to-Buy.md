@@ -1,10 +1,13 @@
 
-## [https://www.amazon.com/Gelfire-Blaster-Rounds-Hopper-Eyewear/dp/B0BS48YKGL/ref=pd_bxgy_d_sccl_2/134-4101503-9027360?pd_rd_w=hovhj&content-id=amzn1.sym.c51e3ad7-b551-4b1a-b43c-3cf69addb649&pf_rd_p=c51e3ad7-b551-4b1a-b43c-3cf69addb649&pf_rd_r=AJH1RGMVAVP4AS27FWK4&pd_rd_wg=sDOkn&pd_rd_r=04ef0d7e-a6e0-4baf-b534-eb5d1049e2b7&pd_rd_i=B0BS48YKGL&psc=1](NERF Pro Gelfire Raid Blaster)
+## [NERF Pro Gelfire Raid Blaster](https://www.amazon.com/Gelfire-Blaster-Rounds-Hopper-Eyewear/dp/B0BS48YKGL/ref=pd_bxgy_d_sccl_2/134-4101503-9027360?pd_rd_w=hovhj&content-id=amzn1.sym.c51e3ad7-b551-4b1a-b43c-3cf69addb649&pf_rd_p=c51e3ad7-b551-4b1a-b43c-3cf69addb649&pf_rd_r=AJH1RGMVAVP4AS27FWK4&pd_rd_wg=sDOkn&pd_rd_r=04ef0d7e-a6e0-4baf-b534-eb5d1049e2b7&pd_rd_i=B0BS48YKGL&psc=1)
 
 * This is a sick option ngl
 * Its a manual priming weapon but it hits hard and shoots far
 * its is the perfect shot gun in toy form
 * it shoots 5 projectiles each shot
+
+![image](https://github.com/SebastianLRinaldi/GelBlasterResearch/assets/58611718/b5f50172-f027-4f0d-acba-a45d5d62aca4)
+
 
 
 
