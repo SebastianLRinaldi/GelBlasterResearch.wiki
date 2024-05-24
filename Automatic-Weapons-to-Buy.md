@@ -69,16 +69,19 @@ _This one listing has a nice deal but the ebay seller only posts 1 item every fe
 
 # OTHER BLASTERS
 
-## Nerf mythic about $40
+### Nerf mythic about $40
 * reviews talk about how it jams more compared to other blasters like the surge
 * about 140 FPS which is I think the lowest in this list
 * looks cool tho
 * tbh only reason its popular is because its nerf
-* XShot blasters at the top are honestly better in every way
+* **XShot blasters at the top are honestly better in every way**
+![image](https://github.com/SebastianLRinaldi/GelBlasterResearch/assets/58611718/e12d1b71-1c8f-443e-8787-c868c8472604)
 
 
-Amazon Brands that could be good?
-## [Multford](https://www.amazon.com/Splatter-Blaster-Suitable-Backyard-Shooting/dp/B0BNFWG5T7/ref=sr_1_5?crid=3QKC4IVQAYY9T&dib=eyJ2IjoiMSJ9.-frcO-0tEI2suXWXJtUE1kZz9JtyE05udO48uS8ZKujnOgHTADIEhxORC67gMI3BxKYulxjgnH5gxOa1Lz15J_7STgB1ptIohqlPieHJLBApjCtb7J8NsM1u6Vl68SwPkByFn_aIM8rd3uoeEQAQbZmnq-ajk9_8pB6Ybq9i2utgBF50nNZcHog0tgU_6CAJ6X-lZVBXBIL01O5MuNpwlYVoK6BwAsH3G2OttCExotxD0ENVJBQERPvClRzVjZwcImPAtxnKeLQNyCS3jD3cSotFZ2PdDwjf9Of3FntnX4s.PL0XK44HA6UiD-ctrsqZoPr8GTVZa_h8Hy-eXrzsqMw&dib_tag=se&keywords=CAISSA%2BM416%2BGel%2BBall%2BBlaster&qid=1716281719&sprefix=caissa%2Bm416%2Bgel%2Bball%2Bblaster%2Caps%2C571&sr=8-5&th=1)
+
+
+## Amazon Brands that could be good?
+### [Multford](https://www.amazon.com/Splatter-Blaster-Suitable-Backyard-Shooting/dp/B0BNFWG5T7/ref=sr_1_5?crid=3QKC4IVQAYY9T&dib=eyJ2IjoiMSJ9.-frcO-0tEI2suXWXJtUE1kZz9JtyE05udO48uS8ZKujnOgHTADIEhxORC67gMI3BxKYulxjgnH5gxOa1Lz15J_7STgB1ptIohqlPieHJLBApjCtb7J8NsM1u6Vl68SwPkByFn_aIM8rd3uoeEQAQbZmnq-ajk9_8pB6Ybq9i2utgBF50nNZcHog0tgU_6CAJ6X-lZVBXBIL01O5MuNpwlYVoK6BwAsH3G2OttCExotxD0ENVJBQERPvClRzVjZwcImPAtxnKeLQNyCS3jD3cSotFZ2PdDwjf9Of3FntnX4s.PL0XK44HA6UiD-ctrsqZoPr8GTVZa_h8Hy-eXrzsqMw&dib_tag=se&keywords=CAISSA%2BM416%2BGel%2BBall%2BBlaster&qid=1716281719&sprefix=caissa%2Bm416%2Bgel%2Bball%2Bblaster%2Caps%2C571&sr=8-5&th=1)
 
 * M416 Style
 
@@ -88,7 +91,7 @@ Amazon Brands that could be good?
 
 
 
-## [CAISSA]
+### [CAISSA]
 
 * Kinda expensive but if you want a really good brand, but in the smaller form factor with color colors
 * AKM-47 Style
