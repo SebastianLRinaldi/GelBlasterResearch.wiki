@@ -1,5 +1,7 @@
 # Welcome to the GelBlaster Research wiki!
 
+- Orders will need to be here at least 1-2 days before June 22nd in time for the blaster battle just as a heads up so you can charge batteries and gel rounds.
+
 ## [Automatic Firing Guns ($15-$35)](https://github.com/SebastianLRinaldi/GelBlasterResearch/wiki/Automatic-Weapons-to-Buy)
 
   * I recommend these because they are gonna be the most reliable and best bang for your buck
