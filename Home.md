@@ -15,10 +15,12 @@
 
 # Quick Notes about Buying a gel blaster not from this list
 So if you don't like any of the style or price of these... 
-- Amazon is a good start but watch out for crappy ones
+- Target, Walmart, Fred Meyer, and Hobby Lobby sell these so if you have gift cards you might be able to get a lower price than what I found
+- Amazon is a good start but watch out for crappy ones, look for reviews about jaming and battery life
 - Amazon & Ebay sometimes has awesome deals so watch for those for a better price
-- Facebook market place also has amazing deals if you can find them
+- Facebook market place also has decent prices if you can find them
 - A lot of the cheaper Manual priming weapons can be found at places like good will, you might even be able to find higher end automatic ones if you are lucky 
+
  
 
 
